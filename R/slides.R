@@ -60,6 +60,6 @@ open_slide <- function(name, slides = "slides") {
 }
 
 
-print_labels <- function(data) {
-  walk(names(data), ~ cat(.x, ":", attr(data[[.x]], "label") %||% "No label", "\n"))
+print_lbl <- function(data) {
+  purrr:::walk(names(data), ~ cat(.x, ":", attr(data[[.x]], "label") %||% "No label", "\n"))
 }
