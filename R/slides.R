@@ -58,3 +58,8 @@ open_slide <- function(name, slides = "slides") {
   browseURL(here::here(slides, paste0(name, ".html")))
 
 }
+
+
+print_labels <- function(data) {
+  walk(names(data), ~ cat(.x, ":", attr(data[[.x]], "label") %||% "No label", "\n"))
+}
