@@ -1,7 +1,7 @@
 
 # copy folders
 
-copy_folder <- function(source, dest, incl_dirs) {
+copy_folder <- \(source, dest, incl_dirs) {
   old <- dir(path = here::here(source), pattern = incl_dirs, full.names = T)
 
   new <- gsub(source, dest, old)
@@ -12,11 +12,9 @@ copy_folder <- function(source, dest, incl_dirs) {
 
 # copy_folder("docs", "slides2", "libs|imgs|figures")
 
-
-
 ## copy files
 
-copy_file <- function(source, dest, pattern) {
+copy_file <- \(source, dest, pattern) {
   old  <- here::here(list.files(path = source, pattern = pattern, full.names = T))
   new <- gsub(source, dest, old)
 
@@ -28,7 +26,7 @@ copy_file <- function(source, dest, pattern) {
 
 # render slide to html
 
-render_slide <- function(name = ".qmd", docs = "docs",
+render_slide <- \(name = ".qmd", docs = "docs",
                           slides = "slides", ext = ".css|.html",
                           includes = "libs|figures", folder = F) {
 
@@ -45,7 +43,7 @@ render_slide <- function(name = ".qmd", docs = "docs",
 }
 
 # open documents
-open_doc <- function(name, docs = "docs") {
+open_doc <- \(name, docs = "docs") {
 
   rstudioapi::navigateToFile(here::here(docs, paste0(name, ".qmd")))
 
@@ -53,13 +51,13 @@ open_doc <- function(name, docs = "docs") {
 
 # open html slides
 
-open_slide <- function(name, slides = "slides") {
+open_slide <- \(name, slides = "slides") {
 
   browseURL(here::here(slides, paste0(name, ".html")))
 
 }
 
 
-print_lbl <- function(data) {
+print_lbl <- \(data) {
   purrr:::walk(names(data), ~ cat(.x, ":", attr(data[[.x]], "label") %||% "No label", "\n"))
 }
