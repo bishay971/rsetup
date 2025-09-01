@@ -142,7 +142,6 @@ get_data <- \(uid, linkid="3t8jy8a8") {
 }
 
 
-# load(url("https://tinyurl.com/3t8jy8a8"))
 
 
 day_folder <- \(uid, linkid="3t8jy8a8"){
