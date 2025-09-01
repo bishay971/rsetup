@@ -200,6 +200,5 @@ install_pdf <- \() {
 run_jobs <- \(){
   path <- file.choose()
 
-  # path <- "C:\Users\m1s1n\Documents\R\r-course-2021\00_participants\00_getting_started\install_packages.R"
   rstudioapi::jobRunScript(path, importEnv = TRUE)
 }
