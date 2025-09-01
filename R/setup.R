@@ -142,8 +142,6 @@ get_data <- \(uid, linkid="3t8jy8a8") {
 }
 
 
-
-
 day_folder <- \(uid, linkid="3t8jy8a8"){
 
   training_links <- load_url(linkid)
@@ -151,7 +149,6 @@ day_folder <- \(uid, linkid="3t8jy8a8"){
   training_links[training_links$uid == uid & !is.na(training_links$uid), 1] |> as.character()
 
 }
-
 
 
 get_folder <- function(url_path, set_path = rsetup::set_path()) {
