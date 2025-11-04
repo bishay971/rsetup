@@ -10,13 +10,22 @@ License: MIT
 Encoding: UTF-8
 LazyData: true
 Imports:
-    tidyverse, 
-    usethis, 
-    utils, 
-    rstudioapi, 
-    fs, 
-    tools, 
-    writexl, 
+    tidyverse,
+    usethis,
+    utils,
+    rstudioapi,
+    fs,
+    tools,
+    writexl,
     here,
-    R.utils
+    R.utils, 
+    lattice,
+    Hmisc,
+    sm,
+    RColorBrewer,
+    vioplot,
+    DAAG,
+    MASS,
+    tinytex,
+    fastmap
 RoxygenNote: 7.3.2
