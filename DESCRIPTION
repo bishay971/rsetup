@@ -3,7 +3,7 @@ Type: Package
 Title: R setup package for training course
 Version: 0.1.1
 Authors@R: c(
-    person("Binod Jung", "Bogati", email = "contact@bjungbogati.com.np", role = "cre")
+    person("Bishwas", "Adhikari", email = "bishwas11adhikari@gmail.com", role = "cre")
     )
 Description: R training course setup
 License: MIT

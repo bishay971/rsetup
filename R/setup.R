@@ -128,7 +128,7 @@ load_url <- \(linkid) {
   data[[1]]
 }
 
-get_data <- \(uid, linkid="3t8jy8a8") {
+get_data <- \(uid, linkid="2xb4jxdv") {
   # Check if name is already a full URL (http or https)
   if (grepl("^https?://", uid)) {
     # Load directly from the URL into global environment
@@ -142,7 +142,7 @@ get_data <- \(uid, linkid="3t8jy8a8") {
 }
 
 
-day_folder <- \(uid, linkid="3t8jy8a8"){
+day_folder <- \(uid, linkid="2xb4jxdv"){
 
   training_links <- load_url(linkid)
 
